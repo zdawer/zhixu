@@ -2,7 +2,9 @@
 
 植序是一个中文植物生长建模与实验设计工作台。可以从一株福白菊的逐日变化开始，查看摘叶后各器官干重和碳分配的模拟轨迹，再用大豆、鹰嘴豆案例研究哪些观测有助于选择处理方案。
 
-**[福白菊生长回放](https://zhixu-plant-lab.lofty-melon-1578.chatgpt.site/#sim)** · [研究对话](https://zhixu-plant-lab.lofty-melon-1578.chatgpt.site/#chat) · [跨论文组装](https://zhixu-plant-lab.lofty-melon-1578.chatgpt.site/#assembly) · [摘叶决策](https://zhixu-plant-lab.lofty-melon-1578.chatgpt.site/#choice)
+**[打开植序 · GitHub Pages](https://zdawer.github.io/zhixu/)**
+
+[福白菊生长回放](https://zdawer.github.io/zhixu/#sim) · [研究对话](https://zdawer.github.io/zhixu/#chat) · [跨论文组装](https://zdawer.github.io/zhixu/#assembly) · [摘叶决策](https://zdawer.github.io/zhixu/#choice)
 
 ## 先试一次摘叶实验
 
@@ -35,6 +37,10 @@ node check.cjs
 ```
 
 打开 `dist/index.html` 即可使用浏览器内置的模型、对话和示例。静态部署只需发布 `dist` 目录。对话和临时修改会随刷新清空，请预先导出。
+
+### 发布到 GitHub Pages
+
+源码在 `main` 分支。[在线版](https://zdawer.github.io/zhixu/)由 [`gh-pages` 分支](https://github.com/zdawer/zhixu/tree/gh-pages)的根目录发布。更新网页时，先在 `main` 运行上面的构建和自检，再将 `dist/index.html` 提交为 `gh-pages` 根目录的 `index.html`，保留 `.nojekyll`。GitHub 会在发布分支更新后部署新版本。
 
 ### 可选本机服务
 
